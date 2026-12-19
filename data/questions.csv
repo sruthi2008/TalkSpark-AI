@@ -1,0 +1,501 @@
+question_id,question_text,category,interest,occasion,conversation_style,difficulty,tags
+Q001,What is the most memorable thing about hostel food?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|hostel|food
+Q002,"If hostel food were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|hostel|food
+Q003,What is one thing about hostel food you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|hostel|food
+Q004,How has hostel food shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|hostel|food
+Q005,Should colleges do more to improve hostel food?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|hostel|food
+Q006,What is the most memorable thing about group projects?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|group|projects
+Q007,"If group projects were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|group|projects
+Q008,What is one thing about group projects you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|group|projects
+Q009,How has group projects shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|group|projects
+Q010,Should colleges do more to improve group projects?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|group|projects
+Q011,What is the most memorable thing about last-minute assignments?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|last-minute|assignments
+Q012,"If last-minute assignments were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|last-minute|assignments
+Q013,What is one thing about last-minute assignments you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|last-minute|assignments
+Q014,How has last-minute assignments shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|last-minute|assignments
+Q015,Should colleges do more to improve last-minute assignments?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|last-minute|assignments
+Q016,What is the most memorable thing about the college canteen?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|the|canteen
+Q017,"If the college canteen were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|the|canteen
+Q018,What is one thing about the college canteen you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|the|canteen
+Q019,How has the college canteen shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|the|canteen
+Q020,Should colleges do more to improve the college canteen?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|the|canteen
+Q021,What is the most memorable thing about freshers' parties?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|freshers|parties
+Q022,"If freshers' parties were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|freshers|parties
+Q023,What is one thing about freshers' parties you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|freshers|parties
+Q024,How has freshers' parties shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|freshers|parties
+Q025,Should colleges do more to improve freshers' parties?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|freshers|parties
+Q026,What is the most memorable thing about attendance rules?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|attendance|rules
+Q027,"If attendance rules were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|attendance|rules
+Q028,What is one thing about attendance rules you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|attendance|rules
+Q029,How has attendance rules shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|attendance|rules
+Q030,Should colleges do more to improve attendance rules?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|attendance|rules
+Q031,What is the most memorable thing about exam week?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|exam|week
+Q032,"If exam week were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|exam|week
+Q033,What is one thing about exam week you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|exam|week
+Q034,How has exam week shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|exam|week
+Q035,Should colleges do more to improve exam week?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|exam|week
+Q036,What is the most memorable thing about placement season?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|placement|season
+Q037,"If placement season were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|placement|season
+Q038,What is one thing about placement season you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|placement|season
+Q039,How has placement season shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|placement|season
+Q040,Should colleges do more to improve placement season?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|placement|season
+Q041,What is the most memorable thing about college fests?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|fests
+Q042,"If college fests were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|fests
+Q043,What is one thing about college fests you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|fests
+Q044,How has college fests shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|fests
+Q045,Should colleges do more to improve college fests?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|fests
+Q046,What is the most memorable thing about professors' quirks?,College,college,First meeting|College|Online conversation,casual,easy,college|casual|professors|quirks
+Q047,"If professors' quirks were a movie scene, what would happen in it?",College,college,Friends|College|Online conversation,funny,easy,college|funny|professors|quirks
+Q048,What is one thing about professors' quirks you would change if you were the principal?,College,college,Friends|Group discussion|College,creative,medium,college|creative|professors|quirks
+Q049,How has professors' quirks shaped the person you are becoming?,College,college,Friends|Family gathering,deep,hard,college|deep|professors|quirks
+Q050,Should colleges do more to improve professors' quirks?,College,college,Group discussion|Professional networking|College,thought-provoking,medium,college|thought-provoking|professors|quirks
+Q051,Which of the Bollywood comedies would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|bollywood|comedies
+Q052,"If your college life were one of the Bollywood comedies, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|bollywood|comedies
+Q053,"If you could cast yourself in any of the Bollywood comedies, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|bollywood|comedies
+Q054,What can Bollywood comedies teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|bollywood|comedies
+Q055,What is the most overrated thing about Bollywood comedies?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|bollywood|comedies
+Q056,Which of the superhero films would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|superhero|films
+Q057,"If your college life were one of the superhero films, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|superhero|films
+Q058,"If you could cast yourself in any of the superhero films, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|superhero|films
+Q059,What can superhero films teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|superhero|films
+Q060,What is the most overrated thing about superhero films?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|superhero|films
+Q061,Which of the K-dramas would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|k-dramas
+Q062,"If your college life were one of the K-dramas, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|k-dramas
+Q063,"If you could cast yourself in any of the K-dramas, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|k-dramas
+Q064,What can K-dramas teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|k-dramas
+Q065,What is the most overrated thing about K-dramas?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|k-dramas
+Q066,Which of the Telugu blockbusters would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|telugu|blockbusters
+Q067,"If your college life were one of the Telugu blockbusters, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|telugu|blockbusters
+Q068,"If you could cast yourself in any of the Telugu blockbusters, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|telugu|blockbusters
+Q069,What can Telugu blockbusters teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|telugu|blockbusters
+Q070,What is the most overrated thing about Telugu blockbusters?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|telugu|blockbusters
+Q071,Which of the horror films would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|horror|films
+Q072,"If your college life were one of the horror films, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|horror|films
+Q073,"If you could cast yourself in any of the horror films, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|horror|films
+Q074,What can horror films teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|horror|films
+Q075,What is the most overrated thing about horror films?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|horror|films
+Q076,Which of the animated films would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|animated|films
+Q077,"If your college life were one of the animated films, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|animated|films
+Q078,"If you could cast yourself in any of the animated films, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|animated|films
+Q079,What can animated films teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|animated|films
+Q080,What is the most overrated thing about animated films?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|animated|films
+Q081,Which of the sci-fi thrillers would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|sci-fi|thrillers
+Q082,"If your college life were one of the sci-fi thrillers, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|sci-fi|thrillers
+Q083,"If you could cast yourself in any of the sci-fi thrillers, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|sci-fi|thrillers
+Q084,What can sci-fi thrillers teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|sci-fi|thrillers
+Q085,What is the most overrated thing about sci-fi thrillers?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|sci-fi|thrillers
+Q086,Which of the web series would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|web|series
+Q087,"If your college life were one of the web series, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|web|series
+Q088,"If you could cast yourself in any of the web series, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|web|series
+Q089,What can web series teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|web|series
+Q090,What is the most overrated thing about web series?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|web|series
+Q091,Which of the film sequels would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|film|sequels
+Q092,"If your college life were one of the film sequels, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|film|sequels
+Q093,"If you could cast yourself in any of the film sequels, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|film|sequels
+Q094,What can film sequels teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|film|sequels
+Q095,What is the most overrated thing about film sequels?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|film|sequels
+Q096,Which of the biopics would you recommend to someone who has never watched one?,Movies and dramas,movies,First meeting|College|Online conversation,casual,easy,movies|casual|biopics
+Q097,"If your college life were one of the biopics, what would the title be?",Movies and dramas,movies,Friends|College|Online conversation,funny,easy,movies|funny|biopics
+Q098,"If you could cast yourself in any of the biopics, which role would you take and why?",Movies and dramas,movies,Friends|Group discussion|College,creative,medium,movies|creative|biopics
+Q099,What can biopics teach us about real life that textbooks cannot?,Movies and dramas,movies,Friends|Family gathering,deep,hard,movies|deep|biopics
+Q100,What is the most overrated thing about biopics?,Movies and dramas,movies,Group discussion|Professional networking|College,thought-provoking,medium,movies|thought-provoking|biopics
+Q101,What is one app or gadget related to artificial intelligence you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|artificial|intelligence
+Q102,"If you could invent an app to solve one funny college problem using artificial intelligence, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|artificial|intelligence
+Q103,"If artificial intelligence had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|artificial|intelligence
+Q104,Is artificial intelligence making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|artificial|intelligence
+Q105,How will artificial intelligence change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|artificial|intelligence
+Q106,What is one app or gadget related to smartphones you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|smartphones
+Q107,"If you could invent an app to solve one funny college problem using smartphones, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|smartphones
+Q108,"If smartphones had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|smartphones
+Q109,Is smartphones making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|smartphones
+Q110,How will smartphones change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|smartphones
+Q111,What is one app or gadget related to social media you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|social|media
+Q112,"If you could invent an app to solve one funny college problem using social media, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|social|media
+Q113,"If social media had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|social|media
+Q114,Is social media making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|social|media
+Q115,How will social media change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|social|media
+Q116,What is one app or gadget related to video games you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|video|games
+Q117,"If you could invent an app to solve one funny college problem using video games, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|video|games
+Q118,"If video games had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|video|games
+Q119,Is video games making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|video|games
+Q120,How will video games change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|video|games
+Q121,What is one app or gadget related to electric cars you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|electric|cars
+Q122,"If you could invent an app to solve one funny college problem using electric cars, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|electric|cars
+Q123,"If electric cars had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|electric|cars
+Q124,Is electric cars making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|electric|cars
+Q125,How will electric cars change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|electric|cars
+Q126,What is one app or gadget related to coding bootcamps you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|coding|bootcamps
+Q127,"If you could invent an app to solve one funny college problem using coding bootcamps, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|coding|bootcamps
+Q128,"If coding bootcamps had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|coding|bootcamps
+Q129,Is coding bootcamps making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|coding|bootcamps
+Q130,How will coding bootcamps change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|coding|bootcamps
+Q131,What is one app or gadget related to smartwatches you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|smartwatches
+Q132,"If you could invent an app to solve one funny college problem using smartwatches, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|smartwatches
+Q133,"If smartwatches had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|smartwatches
+Q134,Is smartwatches making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|smartwatches
+Q135,How will smartwatches change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|smartwatches
+Q136,What is one app or gadget related to cloud storage you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|cloud|storage
+Q137,"If you could invent an app to solve one funny college problem using cloud storage, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|cloud|storage
+Q138,"If cloud storage had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|cloud|storage
+Q139,Is cloud storage making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|cloud|storage
+Q140,How will cloud storage change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|cloud|storage
+Q141,What is one app or gadget related to robotics you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|robotics
+Q142,"If you could invent an app to solve one funny college problem using robotics, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|robotics
+Q143,"If robotics had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|robotics
+Q144,Is robotics making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|robotics
+Q145,How will robotics change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|robotics
+Q146,What is one app or gadget related to cybersecurity you cannot live without?,Technology,technology,First meeting|College|Online conversation,casual,easy,technology|casual|cybersecurity
+Q147,"If you could invent an app to solve one funny college problem using cybersecurity, what would it do?",Technology,technology,Friends|College|Online conversation,funny,medium,technology|funny|cybersecurity
+Q148,"If cybersecurity had a personality, what would it be like?",Technology,technology,Friends|Group discussion|College,creative,easy,technology|creative|cybersecurity
+Q149,Is cybersecurity making people more connected or more distracted?,Technology,technology,Friends|Family gathering,deep,hard,technology|deep|cybersecurity
+Q150,How will cybersecurity change the way professionals work in the next ten years?,Technology,technology,Professional networking|Group discussion|Professional networking,professional,medium,technology|professional|cybersecurity
+Q151,What is your favourite thing about street food?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|street
+Q152,What is the weirdest opinion you hold about street food?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|street
+Q153,"If you opened a restaurant built around street food, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|street
+Q154,What memory does street food bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|street
+Q155,How do street food reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|street
+Q156,What is your favourite thing about biryani?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|biryani
+Q157,What is the weirdest opinion you hold about biryani?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|biryani
+Q158,"If you opened a restaurant built around biryani, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|biryani
+Q159,What memory does biryani bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|biryani
+Q160,How do biryani reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|biryani
+Q161,What is your favourite thing about chai and coffee?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|chai|and|coffee
+Q162,What is the weirdest opinion you hold about chai and coffee?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|chai|and|coffee
+Q163,"If you opened a restaurant built around chai and coffee, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|chai|and|coffee
+Q164,What memory does chai and coffee bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|chai|and|coffee
+Q165,How do chai and coffee reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|chai|and|coffee
+Q166,What is your favourite thing about desserts?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|desserts
+Q167,What is the weirdest opinion you hold about desserts?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|desserts
+Q168,"If you opened a restaurant built around desserts, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|desserts
+Q169,What memory does desserts bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|desserts
+Q170,How do desserts reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|desserts
+Q171,What is your favourite thing about spicy food?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|spicy
+Q172,What is the weirdest opinion you hold about spicy food?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|spicy
+Q173,"If you opened a restaurant built around spicy food, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|spicy
+Q174,What memory does spicy food bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|spicy
+Q175,How do spicy food reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|spicy
+Q176,What is your favourite thing about home-cooked meals?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|home-cooked|meals
+Q177,What is the weirdest opinion you hold about home-cooked meals?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|home-cooked|meals
+Q178,"If you opened a restaurant built around home-cooked meals, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|home-cooked|meals
+Q179,What memory does home-cooked meals bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|home-cooked|meals
+Q180,How do home-cooked meals reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|home-cooked|meals
+Q181,What is your favourite thing about fast food?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|fast
+Q182,What is the weirdest opinion you hold about fast food?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|fast
+Q183,"If you opened a restaurant built around fast food, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|fast
+Q184,What memory does fast food bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|fast
+Q185,How do fast food reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|fast
+Q186,What is your favourite thing about breakfast?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|breakfast
+Q187,What is the weirdest opinion you hold about breakfast?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|breakfast
+Q188,"If you opened a restaurant built around breakfast, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|breakfast
+Q189,What memory does breakfast bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|breakfast
+Q190,How do breakfast reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|breakfast
+Q191,What is your favourite thing about pizza toppings?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|pizza|toppings
+Q192,What is the weirdest opinion you hold about pizza toppings?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|pizza|toppings
+Q193,"If you opened a restaurant built around pizza toppings, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|pizza|toppings
+Q194,What memory does pizza toppings bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|pizza|toppings
+Q195,How do pizza toppings reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|pizza|toppings
+Q196,What is your favourite thing about regional cuisines?,Food,food,First meeting|College|Online conversation,casual,easy,food|casual|regional|cuisines
+Q197,What is the weirdest opinion you hold about regional cuisines?,Food,food,Friends|College|Online conversation,funny,easy,food|funny|regional|cuisines
+Q198,"If you opened a restaurant built around regional cuisines, what would you name it?",Food,food,Friends|Group discussion|College,creative,medium,food|creative|regional|cuisines
+Q199,What memory does regional cuisines bring back for you?,Food,food,Friends|Family gathering,deep,medium,food|deep|regional|cuisines
+Q200,How do regional cuisines reflect culture and tradition in your family?,Food,food,Group discussion|Professional networking|College,thought-provoking,hard,food|thought-provoking|regional|cuisines
+Q201,What is the best experience you have had with mountain trips?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|mountain|trips
+Q202,What is the funniest thing that went wrong during mountain trips?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|mountain|trips
+Q203,"If you could plan the perfect itinerary for mountain trips, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|mountain|trips
+Q204,What do mountain trips teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|mountain|trips
+Q205,What is one rule everyone should follow when it comes to mountain trips?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|mountain|trips
+Q206,What is the best experience you have had with beach holidays?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|beach|holidays
+Q207,What is the funniest thing that went wrong during beach holidays?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|beach|holidays
+Q208,"If you could plan the perfect itinerary for beach holidays, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|beach|holidays
+Q209,What do beach holidays teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|beach|holidays
+Q210,What is one rule everyone should follow when it comes to beach holidays?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|beach|holidays
+Q211,What is the best experience you have had with road trips?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|road|trips
+Q212,What is the funniest thing that went wrong during road trips?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|road|trips
+Q213,"If you could plan the perfect itinerary for road trips, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|road|trips
+Q214,What do road trips teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|road|trips
+Q215,What is one rule everyone should follow when it comes to road trips?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|road|trips
+Q216,What is the best experience you have had with solo travel?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|solo
+Q217,What is the funniest thing that went wrong during solo travel?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|solo
+Q218,"If you could plan the perfect itinerary for solo travel, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|solo
+Q219,What do solo travel teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|solo
+Q220,What is one rule everyone should follow when it comes to solo travel?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|solo
+Q221,What is the best experience you have had with train journeys?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|train|journeys
+Q222,What is the funniest thing that went wrong during train journeys?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|train|journeys
+Q223,"If you could plan the perfect itinerary for train journeys, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|train|journeys
+Q224,What do train journeys teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|train|journeys
+Q225,What is one rule everyone should follow when it comes to train journeys?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|train|journeys
+Q226,What is the best experience you have had with historical places?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|historical|places
+Q227,What is the funniest thing that went wrong during historical places?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|historical|places
+Q228,"If you could plan the perfect itinerary for historical places, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|historical|places
+Q229,What do historical places teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|historical|places
+Q230,What is one rule everyone should follow when it comes to historical places?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|historical|places
+Q231,What is the best experience you have had with backpacking?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|backpacking
+Q232,What is the funniest thing that went wrong during backpacking?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|backpacking
+Q233,"If you could plan the perfect itinerary for backpacking, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|backpacking
+Q234,What do backpacking teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|backpacking
+Q235,What is one rule everyone should follow when it comes to backpacking?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|backpacking
+Q236,What is the best experience you have had with city tours?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|city|tours
+Q237,What is the funniest thing that went wrong during city tours?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|city|tours
+Q238,"If you could plan the perfect itinerary for city tours, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|city|tours
+Q239,What do city tours teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|city|tours
+Q240,What is one rule everyone should follow when it comes to city tours?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|city|tours
+Q241,What is the best experience you have had with camping?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|camping
+Q242,What is the funniest thing that went wrong during camping?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|camping
+Q243,"If you could plan the perfect itinerary for camping, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|camping
+Q244,What do camping teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|camping
+Q245,What is one rule everyone should follow when it comes to camping?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|camping
+Q246,What is the best experience you have had with international travel?,Travel,travel,First meeting|College|Online conversation,casual,easy,travel|casual|international
+Q247,What is the funniest thing that went wrong during international travel?,Travel,travel,Friends|College|Online conversation,funny,easy,travel|funny|international
+Q248,"If you could plan the perfect itinerary for international travel, where would you go?",Travel,travel,Friends|Group discussion|College,creative,medium,travel|creative|international
+Q249,What do international travel teach you that staying at home never could?,Travel,travel,Friends|Family gathering,deep,hard,travel|deep|international
+Q250,What is one rule everyone should follow when it comes to international travel?,Travel,travel,Group discussion|Professional networking|College,thought-provoking,medium,travel|thought-provoking|international
+Q251,What is your all-time favourite pick from old Telugu songs?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|old|telugu|songs
+Q252,"If old Telugu songs had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|old|telugu|songs
+Q253,"If you built a road-trip playlist from old Telugu songs, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|old|telugu|songs
+Q254,How do old Telugu songs affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|old|telugu|songs
+Q255,Is the quality of old Telugu songs getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|old|telugu|songs
+Q256,What is your all-time favourite pick from pop music?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|pop
+Q257,"If pop music had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|pop
+Q258,"If you built a road-trip playlist from pop music, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|pop
+Q259,How do pop music affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|pop
+Q260,Is the quality of pop music getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|pop
+Q261,What is your all-time favourite pick from live concerts?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|live|concerts
+Q262,"If live concerts had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|live|concerts
+Q263,"If you built a road-trip playlist from live concerts, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|live|concerts
+Q264,How do live concerts affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|live|concerts
+Q265,Is the quality of live concerts getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|live|concerts
+Q266,What is your all-time favourite pick from lo-fi beats?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|lo-fi|beats
+Q267,"If lo-fi beats had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|lo-fi|beats
+Q268,"If you built a road-trip playlist from lo-fi beats, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|lo-fi|beats
+Q269,How do lo-fi beats affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|lo-fi|beats
+Q270,Is the quality of lo-fi beats getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|lo-fi|beats
+Q271,What is your all-time favourite pick from film soundtracks?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|film|soundtracks
+Q272,"If film soundtracks had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|film|soundtracks
+Q273,"If you built a road-trip playlist from film soundtracks, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|film|soundtracks
+Q274,How do film soundtracks affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|film|soundtracks
+Q275,Is the quality of film soundtracks getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|film|soundtracks
+Q276,What is your all-time favourite pick from classical music?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|classical
+Q277,"If classical music had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|classical
+Q278,"If you built a road-trip playlist from classical music, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|classical
+Q279,How do classical music affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|classical
+Q280,Is the quality of classical music getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|classical
+Q281,What is your all-time favourite pick from rap and hip-hop?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|rap|and|hip-hop
+Q282,"If rap and hip-hop had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|rap|and|hip-hop
+Q283,"If you built a road-trip playlist from rap and hip-hop, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|rap|and|hip-hop
+Q284,How do rap and hip-hop affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|rap|and|hip-hop
+Q285,Is the quality of rap and hip-hop getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|rap|and|hip-hop
+Q286,What is your all-time favourite pick from playlists?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|playlists
+Q287,"If playlists had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|playlists
+Q288,"If you built a road-trip playlist from playlists, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|playlists
+Q289,How do playlists affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|playlists
+Q290,Is the quality of playlists getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|playlists
+Q291,What is your all-time favourite pick from musical instruments?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|musical|instruments
+Q292,"If musical instruments had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|musical|instruments
+Q293,"If you built a road-trip playlist from musical instruments, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|musical|instruments
+Q294,How do musical instruments affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|musical|instruments
+Q295,Is the quality of musical instruments getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|musical|instruments
+Q296,What is your all-time favourite pick from music festivals?,Music,music,First meeting|College|Online conversation,casual,easy,music|casual|festivals
+Q297,"If music festivals had to describe your mood this week, what would it sound like?",Music,music,Friends|College|Online conversation,funny,easy,music|funny|festivals
+Q298,"If you built a road-trip playlist from music festivals, what are the first three tracks?",Music,music,Friends|Group discussion|College,creative,medium,music|creative|festivals
+Q299,How do music festivals affect your emotions and your productivity?,Music,music,Friends|Family gathering,deep,medium,music|deep|festivals
+Q300,Is the quality of music festivals getting better or worse over time?,Music,music,Group discussion|Professional networking|College,thought-provoking,hard,music|thought-provoking|festivals
+Q301,What is your earliest memory of cricket?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|cricket
+Q302,What is the funniest thing you have seen happen around cricket?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|cricket
+Q303,"If you could design a new rule for cricket, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|cricket
+Q304,What life lessons can cricket teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|cricket
+Q305,Should cricket get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|cricket
+Q306,What is your earliest memory of football?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|football
+Q307,What is the funniest thing you have seen happen around football?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|football
+Q308,"If you could design a new rule for football, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|football
+Q309,What life lessons can football teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|football
+Q310,Should football get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|football
+Q311,What is your earliest memory of badminton?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|badminton
+Q312,What is the funniest thing you have seen happen around badminton?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|badminton
+Q313,"If you could design a new rule for badminton, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|badminton
+Q314,What life lessons can badminton teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|badminton
+Q315,Should badminton get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|badminton
+Q316,What is your earliest memory of IPL matches?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|ipl|matches
+Q317,What is the funniest thing you have seen happen around IPL matches?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|ipl|matches
+Q318,"If you could design a new rule for IPL matches, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|ipl|matches
+Q319,What life lessons can IPL matches teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|ipl|matches
+Q320,Should IPL matches get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|ipl|matches
+Q321,What is your earliest memory of esports?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|esports
+Q322,What is the funniest thing you have seen happen around esports?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|esports
+Q323,"If you could design a new rule for esports, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|esports
+Q324,What life lessons can esports teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|esports
+Q325,Should esports get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|esports
+Q326,What is your earliest memory of kabaddi?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|kabaddi
+Q327,What is the funniest thing you have seen happen around kabaddi?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|kabaddi
+Q328,"If you could design a new rule for kabaddi, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|kabaddi
+Q329,What life lessons can kabaddi teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|kabaddi
+Q330,Should kabaddi get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|kabaddi
+Q331,What is your earliest memory of the Olympic Games?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|the|olympic|games
+Q332,What is the funniest thing you have seen happen around the Olympic Games?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|the|olympic|games
+Q333,"If you could design a new rule for the Olympic Games, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|the|olympic|games
+Q334,What life lessons can the Olympic Games teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|the|olympic|games
+Q335,Should the Olympic Games get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|the|olympic|games
+Q336,What is your earliest memory of fitness and gym?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|fitness|and|gym
+Q337,What is the funniest thing you have seen happen around fitness and gym?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|fitness|and|gym
+Q338,"If you could design a new rule for fitness and gym, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|fitness|and|gym
+Q339,What life lessons can fitness and gym teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|fitness|and|gym
+Q340,Should fitness and gym get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|fitness|and|gym
+Q341,What is your earliest memory of chess?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|chess
+Q342,What is the funniest thing you have seen happen around chess?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|chess
+Q343,"If you could design a new rule for chess, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|chess
+Q344,What life lessons can chess teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|chess
+Q345,Should chess get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|chess
+Q346,What is your earliest memory of tennis?,Sports,sports,First meeting|College|Online conversation,casual,easy,sports|casual|tennis
+Q347,What is the funniest thing you have seen happen around tennis?,Sports,sports,Friends|College|Online conversation,funny,easy,sports|funny|tennis
+Q348,"If you could design a new rule for tennis, what would it be?",Sports,sports,Friends|Group discussion|College,creative,medium,sports|creative|tennis
+Q349,What life lessons can tennis teach about teamwork and failure?,Sports,sports,Friends|Family gathering,deep,hard,sports|deep|tennis
+Q350,Should tennis get more attention and funding than it does today?,Sports,sports,Group discussion|Professional networking|College,thought-provoking,medium,sports|thought-provoking|tennis
+Q351,What is a small habit related to morning routines that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|morning|routines
+Q352,What is the most ridiculous advice you have heard about morning routines?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|morning|routines
+Q353,"If you could design your dream day around morning routines, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|morning|routines
+Q354,How has your view of morning routines changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|morning|routines
+Q355,How can morning routines help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|morning|routines
+Q356,What is a small habit related to minimalism that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|minimalism
+Q357,What is the most ridiculous advice you have heard about minimalism?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|minimalism
+Q358,"If you could design your dream day around minimalism, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|minimalism
+Q359,How has your view of minimalism changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|minimalism
+Q360,How can minimalism help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|minimalism
+Q361,What is a small habit related to a social media detox that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|a|social|media|detox
+Q362,What is the most ridiculous advice you have heard about a social media detox?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|a|social|media|detox
+Q363,"If you could design your dream day around a social media detox, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|a|social|media|detox
+Q364,How has your view of a social media detox changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|a|social|media|detox
+Q365,How can a social media detox help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|a|social|media|detox
+Q366,What is a small habit related to hobbies that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|hobbies
+Q367,What is the most ridiculous advice you have heard about hobbies?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|hobbies
+Q368,"If you could design your dream day around hobbies, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|hobbies
+Q369,How has your view of hobbies changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|hobbies
+Q370,How can hobbies help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|hobbies
+Q371,What is a small habit related to budgeting as a student that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|budgeting|as|a|student
+Q372,What is the most ridiculous advice you have heard about budgeting as a student?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|budgeting|as|a|student
+Q373,"If you could design your dream day around budgeting as a student, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|budgeting|as|a|student
+Q374,How has your view of budgeting as a student changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|budgeting|as|a|student
+Q375,How can budgeting as a student help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|budgeting|as|a|student
+Q376,What is a small habit related to sleep schedules that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|sleep|schedules
+Q377,What is the most ridiculous advice you have heard about sleep schedules?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|sleep|schedules
+Q378,"If you could design your dream day around sleep schedules, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|sleep|schedules
+Q379,How has your view of sleep schedules changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|sleep|schedules
+Q380,How can sleep schedules help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|sleep|schedules
+Q381,What is a small habit related to fashion trends that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|fashion|trends
+Q382,What is the most ridiculous advice you have heard about fashion trends?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|fashion|trends
+Q383,"If you could design your dream day around fashion trends, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|fashion|trends
+Q384,How has your view of fashion trends changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|fashion|trends
+Q385,How can fashion trends help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|fashion|trends
+Q386,What is a small habit related to self-improvement that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|self-improvement
+Q387,What is the most ridiculous advice you have heard about self-improvement?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|self-improvement
+Q388,"If you could design your dream day around self-improvement, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|self-improvement
+Q389,How has your view of self-improvement changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|self-improvement
+Q390,How can self-improvement help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|self-improvement
+Q391,What is a small habit related to friendship that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|friendship
+Q392,What is the most ridiculous advice you have heard about friendship?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|friendship
+Q393,"If you could design your dream day around friendship, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|friendship
+Q394,How has your view of friendship changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|friendship
+Q395,How can friendship help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|friendship
+Q396,What is a small habit related to work-life balance that improved your life?,Lifestyle,lifestyle,First meeting|College|Online conversation,casual,easy,lifestyle|casual|work-life|balance
+Q397,What is the most ridiculous advice you have heard about work-life balance?,Lifestyle,lifestyle,Friends|College|Online conversation,funny,easy,lifestyle|funny|work-life|balance
+Q398,"If you could design your dream day around work-life balance, what would it look like?",Lifestyle,lifestyle,Friends|Group discussion|College,creative,medium,lifestyle|creative|work-life|balance
+Q399,How has your view of work-life balance changed since you started college?,Lifestyle,lifestyle,Friends|Family gathering,deep,hard,lifestyle|deep|work-life|balance
+Q400,How can work-life balance help early-career professionals stay productive?,Lifestyle,lifestyle,Professional networking|Group discussion|Professional networking,professional,medium,lifestyle|professional|work-life|balance
+Q401,What is your funniest story about waking up late for an exam?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|waking|up|late|for|an|exam
+Q402,How would you handle waking up late for an exam with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|waking|up|late|for|an|exam
+Q403,"If a comedy writer turned waking up late for an exam into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|waking|up|late|for|an|exam
+Q404,"What did you learn from waking up late for an exam, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|waking|up|late|for|an|exam
+Q405,Why do you think waking up late for an exam is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|waking|up|late|for|an|exam
+Q406,What is your funniest story about sending a message to the wrong person?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|sending|a|message|to|the|wrong|person
+Q407,How would you handle sending a message to the wrong person with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|sending|a|message|to|the|wrong|person
+Q408,"If a comedy writer turned sending a message to the wrong person into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|sending|a|message|to|the|wrong|person
+Q409,"What did you learn from sending a message to the wrong person, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|sending|a|message|to|the|wrong|person
+Q410,Why do you think sending a message to the wrong person is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|sending|a|message|to|the|wrong|person
+Q411,What is your funniest story about forgetting someone's name?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|forgetting|someones|name
+Q412,How would you handle forgetting someone's name with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|forgetting|someones|name
+Q413,"If a comedy writer turned forgetting someone's name into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|forgetting|someones|name
+Q414,"What did you learn from forgetting someone's name, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|forgetting|someones|name
+Q415,Why do you think forgetting someone's name is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|forgetting|someones|name
+Q416,What is your funniest story about a phone dying at a crucial moment?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|a|phone|dying|at|crucial|moment
+Q417,How would you handle a phone dying at a crucial moment with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|a|phone|dying|at|crucial|moment
+Q418,"If a comedy writer turned a phone dying at a crucial moment into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|a|phone|dying|at|crucial|moment
+Q419,"What did you learn from a phone dying at a crucial moment, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|a|phone|dying|at|crucial|moment
+Q420,Why do you think a phone dying at a crucial moment is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|a|phone|dying|at|crucial|moment
+Q421,What is your funniest story about getting lost on campus?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|getting|lost|on|campus
+Q422,How would you handle getting lost on campus with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|getting|lost|on|campus
+Q423,"If a comedy writer turned getting lost on campus into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|getting|lost|on|campus
+Q424,"What did you learn from getting lost on campus, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|getting|lost|on|campus
+Q425,Why do you think getting lost on campus is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|getting|lost|on|campus
+Q426,What is your funniest story about autocorrect fails?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|autocorrect|fails
+Q427,How would you handle autocorrect fails with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|autocorrect|fails
+Q428,"If a comedy writer turned autocorrect fails into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|autocorrect|fails
+Q429,"What did you learn from autocorrect fails, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|autocorrect|fails
+Q430,Why do you think autocorrect fails is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|autocorrect|fails
+Q431,What is your funniest story about a group project where nobody contributes?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|a|group|project|where|nobody|contributes
+Q432,How would you handle a group project where nobody contributes with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|a|group|project|where|nobody|contributes
+Q433,"If a comedy writer turned a group project where nobody contributes into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|a|group|project|where|nobody|contributes
+Q434,"What did you learn from a group project where nobody contributes, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|a|group|project|where|nobody|contributes
+Q435,Why do you think a group project where nobody contributes is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|a|group|project|where|nobody|contributes
+Q436,What is your funniest story about tripping in public?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|tripping|in|public
+Q437,How would you handle tripping in public with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|tripping|in|public
+Q438,"If a comedy writer turned tripping in public into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|tripping|in|public
+Q439,"What did you learn from tripping in public, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|tripping|in|public
+Q440,Why do you think tripping in public is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|tripping|in|public
+Q441,What is your funniest story about a video call with the camera on by mistake?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|a|video|call|with|the|camera|on|by|mistake
+Q442,How would you handle a video call with the camera on by mistake with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|a|video|call|with|the|camera|on|by|mistake
+Q443,"If a comedy writer turned a video call with the camera on by mistake into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|a|video|call|with|the|camera|on|by|mistake
+Q444,"What did you learn from a video call with the camera on by mistake, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|a|video|call|with|the|camera|on|by|mistake
+Q445,Why do you think a video call with the camera on by mistake is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|a|video|call|with|the|camera|on|by|mistake
+Q446,What is your funniest story about mistaking a stranger for a friend?,Funny situations,funny,Friends|College|Online conversation,funny,easy,funny|mistaking|a|stranger|for|friend
+Q447,How would you handle mistaking a stranger for a friend with a completely straight face?,Funny situations,funny,Friends|College|Online conversation,funny,medium,funny|mistaking|a|stranger|for|friend
+Q448,"If a comedy writer turned mistaking a stranger for a friend into a sketch, what would the punchline be?",Funny situations,funny,Friends|Group discussion|College,creative,medium,funny|creative|mistaking|a|stranger|for|friend
+Q449,"What did you learn from mistaking a stranger for a friend, even if it was embarrassing?",Funny situations,funny,Friends|Family gathering,deep,hard,funny|deep|mistaking|a|stranger|for|friend
+Q450,Why do you think mistaking a stranger for a friend is so universally relatable?,Funny situations,funny,Group discussion|Professional networking|College,thought-provoking,medium,funny|thought-provoking|mistaking|a|stranger|for|friend
+Q451,What is the most surprising fact you know about space exploration?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|space|exploration
+Q452,What is the most unbelievable myth about space exploration?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|space|exploration
+Q453,"If you could ask an expert on space exploration one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|space|exploration
+Q454,Why do you think space exploration fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|space|exploration
+Q455,How might space exploration look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|space|exploration
+Q456,What is the most surprising fact you know about ancient civilizations?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|ancient|civilizations
+Q457,What is the most unbelievable myth about ancient civilizations?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|ancient|civilizations
+Q458,"If you could ask an expert on ancient civilizations one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|ancient|civilizations
+Q459,Why do you think ancient civilizations fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|ancient|civilizations
+Q460,How might ancient civilizations look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|ancient|civilizations
+Q461,What is the most surprising fact you know about world records?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|world|records
+Q462,What is the most unbelievable myth about world records?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|world|records
+Q463,"If you could ask an expert on world records one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|world|records
+Q464,Why do you think world records fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|world|records
+Q465,How might world records look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|world|records
+Q466,What is the most surprising fact you know about great inventions?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|great|inventions
+Q467,What is the most unbelievable myth about great inventions?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|great|inventions
+Q468,"If you could ask an expert on great inventions one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|great|inventions
+Q469,Why do you think great inventions fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|great|inventions
+Q470,How might great inventions look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|great|inventions
+Q471,What is the most surprising fact you know about the deep ocean?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|the|deep|ocean
+Q472,What is the most unbelievable myth about the deep ocean?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|the|deep|ocean
+Q473,"If you could ask an expert on the deep ocean one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|the|deep|ocean
+Q474,Why do you think the deep ocean fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|the|ocean
+Q475,How might the deep ocean look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|the|deep|ocean
+Q476,What is the most surprising fact you know about famous scientists?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|famous|scientists
+Q477,What is the most unbelievable myth about famous scientists?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|famous|scientists
+Q478,"If you could ask an expert on famous scientists one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|famous|scientists
+Q479,Why do you think famous scientists fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|famous|scientists
+Q480,How might famous scientists look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|famous|scientists
+Q481,What is the most surprising fact you know about wild animals?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|wild|animals
+Q482,What is the most unbelievable myth about wild animals?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|wild|animals
+Q483,"If you could ask an expert on wild animals one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|wild|animals
+Q484,Why do you think wild animals fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|wild|animals
+Q485,How might wild animals look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|wild|animals
+Q486,What is the most surprising fact you know about world languages?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|world|languages
+Q487,What is the most unbelievable myth about world languages?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|world|languages
+Q488,"If you could ask an expert on world languages one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|world|languages
+Q489,Why do you think world languages fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|world|languages
+Q490,How might world languages look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|world|languages
+Q491,What is the most surprising fact you know about unsolved mysteries?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|unsolved|mysteries
+Q492,What is the most unbelievable myth about unsolved mysteries?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|unsolved|mysteries
+Q493,"If you could ask an expert on unsolved mysteries one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|unsolved|mysteries
+Q494,Why do you think unsolved mysteries fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|unsolved|mysteries
+Q495,How might unsolved mysteries look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|unsolved|mysteries
+Q496,What is the most surprising fact you know about India's history?,General knowledge,knowledge,First meeting|College|Online conversation,casual,easy,knowledge|casual|indias|history
+Q497,What is the most unbelievable myth about India's history?,General knowledge,knowledge,Friends|College|Online conversation,funny,medium,knowledge|funny|indias|history
+Q498,"If you could ask an expert on India's history one question, what would it be?",General knowledge,knowledge,Friends|Group discussion|College,creative,medium,knowledge|creative|indias|history
+Q499,Why do you think India's history fascinates so many people?,General knowledge,knowledge,Friends|Family gathering,deep,medium,knowledge|deep|indias|history
+Q500,How might India's history look a hundred years from now?,General knowledge,knowledge,Group discussion|Professional networking|College,thought-provoking,hard,knowledge|thought-provoking|indias|history

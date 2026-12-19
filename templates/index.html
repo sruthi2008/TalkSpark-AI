@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TalkSpark AI</title>
+<style>
+:root{--bg:#edf0f7;--ink:#1c2030;--mute:#5d6479;--indigo:#3b3fd8;--spark:#ffc531;--coral:#ff6a5c;--card:#fff;--line:#d5dae8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Trebuchet MS",Verdana,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+header{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;padding:.9rem 5vw;background:var(--ink);color:#fff;position:sticky;top:0;z-index:5}
+.logo{font:700 1.4rem Georgia,serif}.logo b{color:var(--spark)}
+nav{display:flex;flex-wrap:wrap;gap:.25rem}
+nav button{background:none;border:0;color:#c9cee4;padding:.4rem .7rem;border-radius:6px;cursor:pointer;font:inherit}
+nav button.on,nav button:hover{background:#2c3150;color:#fff}
+main{max-width:980px;margin:0 auto;padding:2rem 5vw 4rem}
+section{display:none}section.on{display:block}
+.hero{padding:2rem 0 1rem}.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);max-width:12em}
+.hero p{max-width:34em;color:var(--mute);font-size:1.1rem}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.btn{background:var(--indigo);color:#fff;border:0;padding:.7rem 1.1rem;border-radius:999px;font:inherit;font-weight:700;cursor:pointer}
+.btn.alt{background:var(--spark);color:var(--ink)}.btn.ghost{background:#fff;color:var(--indigo);border:2px solid var(--indigo)}
+.btn.sm{padding:.3rem .75rem;font-size:.85rem}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem;margin:1rem 0}
+label{display:block;font-weight:700;margin:.8rem 0 .3rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .8rem;cursor:pointer;font:inherit}
+.chip.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+textarea,input[type=text],select{width:100%;padding:.6rem;border:1.5px solid var(--line);border-radius:8px;font:inherit}
+.bubble{position:relative;background:#fff;border:2px solid var(--ink);border-radius:20px 20px 20px 4px;padding:1rem 1.2rem;margin:1.1rem 0 1.4rem}
+.bubble:nth-child(even){border-radius:20px 20px 4px 20px;background:#fff9e3}
+.bubble .meta{font-size:.82rem;color:var(--mute);display:flex;gap:.8rem;flex-wrap:wrap}
+.bubble .q{font:1.2rem/1.35 Georgia,serif;margin:.3rem 0 .7rem}
+.bubble .acts{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.extra{margin-top:.6rem;padding-left:1rem;border-left:3px solid var(--spark);color:var(--mute)}
+.score{background:var(--spark);color:var(--ink);padding:0 .5rem;border-radius:999px;font-weight:700}
+.big{font:1.6rem/1.3 Georgia,serif;min-height:3em}
+canvas{max-width:100%}
+.timer{font:700 3rem Georgia,serif;color:var(--coral)}
+.bar{display:flex;gap:.6rem;align-items:center;margin:.3rem 0}.bar span{width:9em}
+.bar i{display:block;height:10px;background:var(--indigo);border-radius:5px}
+.note{color:var(--mute);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Talk<b>Spark</b> AI</div>
+  <nav id="nav"></nav>
+</header>
+<main>
+
+<section id="home" class="on">
+  <div class="hero">
+    <h1>Never run out of things to talk about.</h1>
+    <p>Discover interesting conversations, connect through shared interests and make every interaction meaningful with AI.</p>
+    <div class="row">
+      <button class="btn" data-go="gen">Start a conversation</button>
+      <button class="btn alt" data-go="games">Explore conversation games</button>
+      <button class="btn ghost" data-go="practice">Discover your conversation style</button>
+    </div>
+  </div>
+  <div class="panel"><h3>Daily conversation challenge</h3><div class="big" id="daily"></div></div>
+  <div class="panel"><h3>Trending topics</h3><div class="chips" id="trending"></div></div>
+  <div class="panel"><h3>Popular icebreakers</h3><div id="icebreakers"></div></div>
+  <div class="panel"><h3>How TalkSpark works</h3>
+    <p>You describe the occasion, your interests and the mood. TalkSpark reads your request, compares it with a library of 500 questions using two models (TF-IDF and semantic embeddings), ranks the best matches and learns from your ratings.</p>
+    <p class="note">Semantic model running: <b>{{ backend }}</b></p></div>
+</section>
+
+<section id="gen">
+  <h2>Personalised conversation generator</h2>
+  <div class="panel">
+    <label>Occasion</label><div class="chips" id="occ"></div>
+    <label>Interests</label><div class="chips" id="int"></div>
+    <label>Conversation style</label><div class="chips" id="sty"></div>
+    <label for="desc">Describe what you want</label>
+    <textarea id="desc" rows="3" placeholder="I want to discuss something funny about college, movies and technology, but I don't want basic questions."></textarea>
+    <label for="model">Model</label>
+    <select id="model"><option value="semantic">Semantic (embeddings)</option><option value="tfidf">TF-IDF</option></select>
+    <div class="row"><button class="btn" id="go">Find my sparks</button></div>
+  </div>
+  <h2>Your personalised sparks</h2>
+  <div id="results"><p class="note">Pick a few options above and choose "Find my sparks". Your results appear here.</p></div>
+  <h3>Saved favourites</h3><div id="favs"></div>
+</section>
+
+<section id="silence">
+  <h2>Silence Rescue</h2>
+  <p>Paste the last thing they said. Get replies that keep the conversation going.</p>
+  <div class="panel">
+    <label for="msg">Their last message</label><input type="text" id="msg" placeholder="I really love travelling.">
+    <label>Reply style</label><div class="chips" id="rstyle"></div>
+    <div class="row"><button class="btn" id="rescue">Suggest replies</button></div>
+    <div id="rescueOut"></div>
+  </div>
+</section>
+
+<section id="bridge">
+  <h2>Interest Bridge</h2>
+  <p>Pick what each person likes. TalkSpark finds the overlap and the hidden connections.</p>
+  <div class="panel">
+    <label>Person A</label><div class="chips" id="pa"></div>
+    <label>Person B</label><div class="chips" id="pb"></div>
+    <div class="row"><button class="btn" id="bridgeGo">Build the bridge</button></div>
+    <div id="bridgeOut"></div>
+  </div>
+</section>
+
+<section id="games">
+  <h2>Conversation games</h2>
+  <div class="panel"><h3>Spark Roulette</h3>
+    <canvas id="wheel" width="320" height="320" aria-label="Roulette wheel"></canvas>
+    <div class="row"><button class="btn alt" id="spin">Spin the wheel</button></div>
+    <div class="big" id="spinOut"></div></div>
+  <div class="panel"><h3>Hot Seat: rapid-fire</h3>
+    <div class="chips" id="lvl"></div>
+    <div class="row"><button class="btn" id="hsStart">Start round</button><button class="btn ghost" id="hsNext">Next question</button></div>
+    <div class="timer" id="clock">0</div><div class="big" id="hsQ"></div><p class="note" id="hsScore"></p></div>
+  <div class="panel"><h3>StoryChain</h3>
+    <div class="chips" id="genre"></div>
+    <label><input type="checkbox" id="twist"> Unexpected ending</label>
+    <div class="row"><button class="btn" id="storyStart">Start a story</button></div>
+    <div id="story"></div>
+    <input type="text" id="storyIn" placeholder="Add your sentence and press Enter"></div>
+</section>
+
+<section id="practice">
+  <h2>Practise communication</h2>
+  <div class="panel"><h3>Conversation personality explorer</h3><div id="quiz"></div>
+    <div class="row"><button class="btn" id="quizGo">See my profile</button></div><div id="quizOut"></div></div>
+  <div class="panel"><h3>Debate Arena</h3>
+    <label for="topic">Topic</label><select id="topic"></select>
+    <p id="sides" class="note"></p>
+    <textarea id="arg" rows="4" placeholder="Write your argument. Give a reason and an example."></textarea>
+    <div class="row"><button class="btn" id="debGo">Get feedback</button></div><div id="debOut"></div></div>
+</section>
+
+<section id="galaxy">
+  <h2>Topic Galaxy</h2>
+  <p>Click a topic to explore its neighbours and fresh questions.</p>
+  <div class="panel"><canvas id="gal" width="900" height="460" aria-label="Topic graph"></canvas></div>
+  <div class="panel" id="galOut"><p class="note">Select a node.</p></div>
+</section>
+
+</main>
+<script>
+const $=s=>document.querySelector(s), api=(p,b)=>fetch(p,b?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}:{}).then(r=>r.json());
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const OCC=['College','Friends','First meeting','Family gathering','Group discussion','Professional networking','Online conversation'];
+const INT=['Movies','Music','Technology','Food','Travel','Sports','Gaming','Books','Lifestyle','College'];
+const STY=['Funny','Casual','Creative','Deep','Professional','Thought-provoking'];
+const sel={occ:null,int:new Set(),sty:null,rstyle:'friendly',pa:new Set(),pb:new Set(),lvl:'easy',genre:'comedy'};
+let favs=JSON.parse(localStorage.getItem('favs')||'[]'), user=localStorage.getItem('uid')||('u'+Math.random().toString(36).slice(2,8)); localStorage.setItem('uid',user);
+
+function chips(id,list,key,multi,fmt=x=>x){const box=$('#'+id);list.forEach(v=>{const b=el('button','chip',v);b.type='button';b.onclick=()=>{
+  if(multi){sel[key].has(v)?sel[key].delete(v):sel[key].add(v);b.classList.toggle('on')}
+  else{[...box.children].forEach(c=>c.classList.remove('on'));sel[key]=fmt(v);b.classList.add('on')}};box.append(b)})}
+chips('occ',OCC,'occ');chips('int',INT,'int',true);chips('sty',STY,'sty',false,x=>x.toLowerCase());
+chips('rstyle',['Friendly','Funny','Curious','Simple','Interesting'],'rstyle',false,x=>x.toLowerCase());
+chips('pa',INT,'pa',true);chips('pb',INT,'pb',true);
+chips('lvl',['easy','medium','challenging'],'lvl');chips('genre',['comedy','mystery','adventure','fantasy'],'genre');
+
+// navigation
+const PAGES=[['home','Home'],['gen','Generator'],['silence','Silence Rescue'],['bridge','Interest Bridge'],['games','Games'],['practice','Practice'],['galaxy','Topic Galaxy']];
+function go(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));[...$('#nav').children].forEach(b=>b.classList.toggle('on',b.dataset.go===id));if(id==='galaxy')drawGalaxy();scrollTo(0,0)}
+PAGES.forEach(([id,t])=>{const b=el('button','',t);b.dataset.go=id;b.onclick=()=>go(id);$('#nav').append(b)});
+document.querySelectorAll('.hero [data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+
+// home
+api('/api/home').then(d=>{$('#daily').textContent=d.daily;d.trending.forEach(t=>$('#trending').append(el('span','chip',t)));
+  d.icebreakers.forEach(q=>$('#icebreakers').append(el('p','',q)))});
+
+// recommendation results
+function bubble(r,box,model){
+  const b=el('div','bubble'), m=el('div','meta'); m.append(el('span','',r.category),el('span','',r.style),el('span','',r.difficulty));
+  const sc=el('span','score','match '+r.score.toFixed(2));m.append(sc);
+  b.append(m,el('div','q',r.question));
+  const extra=el('div'),acts=el('div','acts');
+  const add=(t,f)=>{const x=el('button','btn ghost sm',t);x.onclick=f;acts.append(x)};
+  add(favs.includes(r.question)?'Saved':'Save',e=>{if(!favs.includes(r.question)){favs.push(r.question);localStorage.setItem('favs',JSON.stringify(favs));e.target.textContent='Saved';renderFavs()}});
+  add('Copy',e=>{navigator.clipboard&&navigator.clipboard.writeText(r.question);e.target.textContent='Copied'});
+  add('Follow-up',async()=>{const d=await api('/api/followup/'+r.question_id);extra.className='extra';extra.replaceChildren(...d.followups.map(f=>el('div','',f)))});
+  add('Similar',async()=>{const d=await api('/api/similar/'+r.question_id);extra.className='extra';extra.replaceChildren(...d.results.map(f=>el('div','',f.question)))});
+  add('Another',async()=>{shown.push(r.question_id);const d=await recommendCall(1,shown);if(d.results[0]){const nb=bubble(d.results[0],box,model);b.replaceWith(nb)}});
+  const rate=el('select');rate.setAttribute('aria-label','Rate relevance');rate.append(new Option('Rate',''));[1,2,3,4,5].forEach(n=>rate.append(new Option(n+' star'+(n>1?'s':''),n)));
+  rate.onchange=()=>{api('/api/feedback',{user_id:user,question_id:r.question_id,model_name:r.model,rating:+rate.value});rate.disabled=true};
+  acts.append(rate);b.append(acts,extra);return b}
+let shown=[];
+const recommendCall=(k,exclude=[])=>api('/api/recommend',{occasion:sel.occ,interests:[...sel.int],style:sel.sty,description:$('#desc').value,model:$('#model').value,k,exclude});
+$('#go').onclick=async()=>{shown=[];const d=await recommendCall(5);const box=$('#results');box.replaceChildren();d.results.forEach(r=>{shown.push(r.question_id);box.append(bubble(r,box))})};
+function renderFavs(){$('#favs').replaceChildren(...(favs.length?favs.map(f=>el('p','',f)):[el('p','note','Nothing saved yet.')]))}renderFavs();
+
+// silence rescue
+$('#rescue').onclick=async()=>{const d=await api('/api/silence',{message:$('#msg').value,style:sel.rstyle});
+  $('#rescueOut').replaceChildren(...d.replies.map(r=>{const b=el('div','bubble');b.append(el('div','q',r));return b}))};
+
+// interest bridge
+$('#bridgeGo').onclick=async()=>{const d=await api('/api/bridge',{a:[...sel.pa],b:[...sel.pb]});const o=$('#bridgeOut');o.replaceChildren();
+  o.append(el('h3','','Shared interests: '+(d.shared.join(', ')||'none yet, so look at the bridges')));
+  d.ideas.forEach(i=>{const b=el('div','bubble'),m=el('div','meta');m.append(el('span','',i.pair),el('span','',i.idea));b.append(m,el('div','q',i.question));o.append(b)})};
+
+// roulette
+const CATS=['Funny questions','Random facts','Would you rather?','Childhood memories','Hypothetical situations','Quick debates','Travel stories'];
+const COL=['#3b3fd8','#ffc531','#ff6a5c','#1c2030','#6c70f0','#e0a800','#d94c3f'];let rot=0;
+function wheel(){const c=$('#wheel'),x=c.getContext('2d'),n=CATS.length,a=2*Math.PI/n;x.clearRect(0,0,320,320);x.save();x.translate(160,160);x.rotate(rot);
+  CATS.forEach((t,i)=>{x.beginPath();x.moveTo(0,0);x.arc(0,0,150,i*a,(i+1)*a);x.fillStyle=COL[i];x.fill();x.save();x.rotate(i*a+a/2);x.fillStyle=i%2&&i!==3?'#1c2030':'#fff';x.font='bold 12px Trebuchet MS';x.textAlign='right';x.fillText(t,140,4);x.restore()});x.restore();
+  x.fillStyle='#ff6a5c';x.beginPath();x.moveTo(318,160);x.lineTo(296,150);x.lineTo(296,170);x.fill()}
+wheel();
+$('#spin').onclick=()=>{const n=CATS.length,a=2*Math.PI/n,pick=Math.floor(Math.random()*n),target=2*Math.PI*6+(2*Math.PI-(pick+.5)*a),start=rot,t0=performance.now();
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,dur=reduce?1:3000;
+  (function f(t){const p=Math.min(1,(t-t0)/dur);rot=start+(target)*(1-Math.pow(1-p,3));wheel();if(p<1)requestAnimationFrame(f);else{rot%=2*Math.PI;api('/api/roulette/'+encodeURIComponent(CATS[pick])).then(d=>$('#spinOut').textContent=CATS[pick]+': '+d.text)}})(t0)};
+
+// hot seat
+let hs={qs:[],i:0,secs:15,timer:null,done:0};
+function hsShow(){clearInterval(hs.timer);if(hs.i>=hs.qs.length){$('#hsQ').textContent='Round complete!';$('#clock').textContent='';$('#hsScore').textContent=`You answered ${hs.done} of ${hs.qs.length}. ${hs.done>=5?'Badge earned: Rapid Responder.':'Try again for the badge.'}`;return}
+  $('#hsQ').textContent=hs.qs[hs.i];let s=hs.secs;$('#clock').textContent=s;hs.timer=setInterval(()=>{s--;$('#clock').textContent=s;if(s<=0){clearInterval(hs.timer);$('#hsQ').textContent+=' (time up)'}},1000)}
+$('#hsStart').onclick=async()=>{const d=await api('/api/hotseat/'+sel.lvl);hs={qs:d.questions,i:0,secs:d.seconds,timer:null,done:0};$('#hsScore').textContent='';hsShow()};
+$('#hsNext').onclick=()=>{if(!hs.qs.length)return;hs.done++;hs.i++;hsShow()};
+
+// storychain
+let turns=[],lines=[];
+async function addStory(t){lines.push(t);const p=el('p','',t);$('#story').append(p)}
+$('#storyStart').onclick=async()=>{turns=[];lines=[];$('#story').replaceChildren();const d=await api('/api/story',{genre:sel.genre,turns:[]});addStory('AI: '+d.text)};
+$('#storyIn').addEventListener('keydown',async e=>{if(e.key!=='Enter'||!e.target.value.trim())return;const t=e.target.value.trim();e.target.value='';turns.push(t);addStory('You: '+t);
+  const d=await api('/api/story',{genre:sel.genre,turns,unexpected_ending:$('#twist').checked});addStory('AI: '+d.text);if(d.end)addStory('The End.')});
+
+// personality quiz + debate
+let quizData=[];const ans=[];
+api('/api/quiz').then(d=>{quizData=d.questions;d.questions.forEach((q,qi)=>{const w=el('div');w.append(el('label','',q.q));const sel_=el('select');sel_.append(new Option('Choose',''));q.options.forEach((o,i)=>sel_.append(new Option(o,i)));sel_.onchange=()=>ans[qi]=+sel_.value;w.append(sel_);$('#quiz').append(w)})});
+$('#quizGo').onclick=async()=>{const d=await api('/api/quiz',{answers:ans.filter(a=>a!==undefined)});localStorage.setItem('profile',d.profile);
+  $('#quizOut').replaceChildren(el('h3','',d.profile),el('p','',d.description+'. We will lean towards '+d.style+' questions for you.'),el('p','note',d.note));sel.sty=d.style};
+let debs=[];api('/api/debate/topics').then(d=>{debs=d.topics;d.topics.forEach((t,i)=>$('#topic').append(new Option(t.topic,i)));showSides()});
+function showSides(){const t=debs[$('#topic').value||0];if(t)$('#sides').textContent='Side A: '+t.a+'  |  Side B: '+t.b}$('#topic').onchange=showSides;
+$('#debGo').onclick=async()=>{const t=debs[$('#topic').value||0];const d=await api('/api/debate',{topic:t.topic,argument:$('#arg').value});const o=$('#debOut');o.replaceChildren();
+  Object.entries(d.scores).forEach(([k,v])=>{const r=el('div','bar');const i=el('i');i.style.width=v*14+'px';r.append(el('span','',k+' '+v+'/10'),i);o.append(r)});d.tips.forEach(t=>o.append(el('p','note',t)))};
+
+// topic galaxy
+let G=null;
+async function drawGalaxy(){if(!G)G=await api('/api/galaxy');const c=$('#gal'),x=c.getContext('2d'),W=c.width,H=c.height,n=G.nodes.length;
+  const pos={};G.nodes.forEach((v,i)=>{const a=2*Math.PI*i/n-Math.PI/2;pos[v]=[W/2+Math.cos(a)*W*.36,H/2+Math.sin(a)*H*.38]});G.pos=pos;
+  x.clearRect(0,0,W,H);x.strokeStyle='#aab1cc';x.lineWidth=1.5;G.edges.forEach(([a,b])=>{x.beginPath();x.moveTo(...pos[a]);x.lineTo(...pos[b]);x.stroke()});
+  G.nodes.forEach((v,i)=>{x.beginPath();x.arc(...pos[v],34,0,7);x.fillStyle=COL[i%COL.length];x.fill();x.fillStyle=i%2&&i!==3?'#1c2030':'#fff';x.font='bold 13px Trebuchet MS';x.textAlign='center';x.fillText(v,pos[v][0],pos[v][1]+4)})}
+$('#gal').onclick=async e=>{if(!G||!G.pos)return;const c=$('#gal'),r=c.getBoundingClientRect(),px=(e.clientX-r.left)*c.width/r.width,py=(e.clientY-r.top)*c.height/r.height;
+  const hit=G.nodes.find(v=>Math.hypot(G.pos[v][0]-px,G.pos[v][1]-py)<36);if(!hit)return;const d=await api('/api/galaxy/'+hit);
+  $('#galOut').replaceChildren(el('h3','',hit),el('p','','Connected to: '+d.related.join(', ')),el('p','note','Sub-topics: '+d.subtopics.join(' / ')),...d.questions.map(q=>el('p','',q)))};
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+,Precision@5,MRR,NDCG@5
+tfidf,0.342,0.688,0.404
+semantic,0.833,0.917,0.843
